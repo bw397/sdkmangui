@@ -1,0 +1,5 @@
+Default versions
+  gradle  9.9.3
+  java    21.0.13.1.2-amzn
+  jbang   0.143.0
+  scala   3.10.1

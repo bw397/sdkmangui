@@ -1,0 +1,4 @@
+Current default versions:
+gradle 9.9.3
+jbang 0.143.0
+scala 3.10.1
